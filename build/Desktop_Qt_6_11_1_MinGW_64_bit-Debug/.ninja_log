@@ -1,0 +1,9 @@
+# ninja log v7
+9	883	8020056599415485	Scoreboard_autogen/timestamp	845c20f63370f37d
+9	883	8020056599415485	Scoreboard_autogen/mocs_compilation.cpp	845c20f63370f37d
+9	883	8020056599415485	C:/Users/zhofi/OneDrive/Рабочий стол/Scoreboard/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/Scoreboard_autogen/timestamp	845c20f63370f37d
+9	883	8020056599415485	C:/Users/zhofi/OneDrive/Рабочий стол/Scoreboard/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/Scoreboard_autogen/mocs_compilation.cpp	845c20f63370f37d
+896	4015	8020056600521902	CMakeFiles/Scoreboard.dir/Scoreboard_autogen/mocs_compilation.cpp.obj	d931e33567915a7
+906	4163	8020056600630085	CMakeFiles/Scoreboard.dir/main.cpp.obj	4bf584e909778bf1
+916	4379	8020056600728629	CMakeFiles/Scoreboard.dir/mainwindow.cpp.obj	c40afef02cbc6ffe
+4379	4710	8020056635356315	Scoreboard.exe	db7bf5d6df638d7f
